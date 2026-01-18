@@ -1,7 +1,5 @@
-
-// App.jsx
 import React, { useState } from 'react';
-import './App.css'; // Import the CSS file
+import './App.css'; 
 
 const questions = [
 
